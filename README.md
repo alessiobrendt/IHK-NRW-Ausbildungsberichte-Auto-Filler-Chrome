@@ -17,7 +17,7 @@ Anstatt jeden Bericht mühsam manuell einzutragen, fügt die Extension per Knopf
 
 1. Repository klonen oder herunterladen:
    ```bash
-   git clone https://github.com/DEIN-GITHUB-USERNAME/ihk-berichtsheft-addon.git
+   git clone https://github.com/alessiobrendt/IHK-NRW-Ausbildungsberichte-Auto-Filler-Chrome.git
 	```
 2. Chrome öffnen und chrome://extensions/ aufrufen
 3. Oben rechts den Entwicklermodus aktivieren
