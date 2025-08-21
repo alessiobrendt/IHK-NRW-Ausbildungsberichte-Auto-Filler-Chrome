@@ -1,0 +1,39 @@
+{
+  "name": "IHK NRW Ausbildungsberichte Auto-Filler",
+  "author": "Alessio Brendt",
+  "short_name": "IHK Autofill",
+  "version": "1.0.0",
+  "description": "Wochenberichte zu schreiben ist anstrengend",
+  "manifest_version": 3,
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "permissions": [
+    "contextMenus"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.bildung-ihk-nordwestfalen.de/tibrosBB/azubiHeftEditForm.jsp*"
+      ],
+      "js": [
+        "ihk.js"
+      ],
+      "css": [
+        "ihk.css"
+      ]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "ihk.css"
+      ],
+      "matches": [],
+      "extension_ids": [],
+      "use_dynamic_url": false
+    }
+  ]
+}
